@@ -60,4 +60,34 @@ Before doing anything, open the **Tweaks** page and click **CREATE RESTORE POINT
 | Page | What to do |
 | --- | --- |
 | 🏠 **Home** | Click the big **OPTIMIZE NOW** button. It runs the selected fixes in one click. Leave only the ones you want turned ON. |
-| 🎮 **GPU** | Click **APPLY AMD SETTINGS** or **APPLY NVIDIA SETTINGS** to set your gaming settings. It
+| 🎮 **GPU** | Click **APPLY AMD SETTINGS** or **APPLY NVIDIA SETTINGS** to set your gaming settings. It detects your graphics card automatically. On AMD cards, the **Quick switches** turn **AMD FreeSync** or **Radeon Anti-Lag** on or off. |
+| 🧩 **Essentials** | Pick one-time tweaks with the checkboxes, then click **RUN SELECTED**. |
+| 🛠️ **Tweaks** | Turn individual tweaks on or off with the switches. Turn off any tweak you do not want. |
+
+## ⏳ Step 7 — Wait for it to finish
+
+- Do not close the window while it is working.
+- The program tells you when it is done.
+- Reopen your game (and AMD Software if you use AMD) so new settings take effect.
+
+## ↩️ Step 8 — Undo if you want
+
+- **Tweaks page:** click **RESTORE ALL** to undo the three registry tweaks. Each Windows setting (Game Mode, Windowed Games, HAGS, Core Isolation, Video glitch fix) has its own switch — turn it off there.
+- **GPU page:** click **RESTORE AMD PREFS** to put back the AMD Software preference values saved before applying. The Quick switches (FreeSync, Anti-Lag) keep their own state.
+- **Home page:** click **Restore Balanced plan** to go back to the default power plan. **RESET ALL** only resets the ticked task list.
+
+## ⚠️ Good to know
+
+| Topic | What to know |
+| --- | --- |
+| **NVIDIA settings** | Some (like DSR Factors) are not supported automatically. The app shows them as "not supported". |
+| **AMD settings** | Texture Filtering Quality needs administrator rights. Run the app as administrator. |
+| **Per-game AMD options** | Eyefinity, custom color, etc. are not set. They stay on global defaults. |
+| **Video glitches** | If videos or Discord screen share stutter or repeat frames, turn off **AMD FreeSync** or **Radeon Anti-Lag** in the GPU page Quick switches. Also try **Video glitch fix (MPO off)** under Tweaks → Windows & gaming settings. It needs administrator rights and a Windows restart. |
+| **One PC only** | Only run it on your own PC. Check what each tweak does before turning it on. |
+
+---
+
+## 🎉 That's it!
+
+**Right-click → Run as administrator → Create Restore Point → Click Optimize → Done.**
